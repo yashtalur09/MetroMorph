@@ -8,6 +8,19 @@ It demonstrates how civil and geotechnical engineers evaluate preliminary alignm
 
 ---
 
+## Screenshots
+
+### Mountain-Following 3D Alignment & TBM Simulation (X-Ray Terrain)
+![Mountain-Following 3D Tunnel & TBM](docs/images/mountain-terrain-tbm.jpg)
+
+### Twin-Bore S-Curve Alignment (Top-Down 3D View)
+![Twin-Bore S-Curve Alignment](docs/images/twin-scurve-top.jpg)
+
+### Uneven Terrain, Underground Utilities, Buildings & Risk Zone
+![Uneven Terrain & S-Curve X-Ray View](docs/images/terrain-scurve-xray.jpg)
+
+---
+
 ## Key Features
 
 ### 1. Pre-Construction Planning & Feasibility Dashboard
